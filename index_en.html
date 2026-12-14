@@ -6,12 +6,12 @@
     <title>Phúc Thiện - Front-end Developer (React, TypeScript) | Resume</title>
     <meta
       name="description"
-      content="Phúc Thiện's resume: Front-end Developer with 3+ years of experience, 30+ websites delivered, and independently built full-stack products using React, TypeScript, and PostgreSQL."
+      content="Phúc Thiện's resume: Front-end Developer with 3+ years of experience, 30+ websites delivered, and independently built full-stack web products using React, Next.js, TypeScript, and Express.js."
     />
     <meta property="og:title" content="Phúc Thiện - Front-end Developer (React, TypeScript) | Resume" />
     <meta
       property="og:description"
-      content="Phúc Thiện's resume: Front-end Developer with 3+ years of experience, 30+ websites delivered, and independently built full-stack products using React, TypeScript, and PostgreSQL."
+      content="Phúc Thiện's resume: Front-end Developer with 3+ years of experience, 30+ websites delivered, and independently built full-stack web products using React, Next.js, TypeScript, and Express.js."
     />
     <meta property="og:image" content="https://hpthien1307.github.io/MyCv/avatar.jpg" />
     <link rel="alternate" hreflang="vi" href="https://hpthien1307.github.io/MyCv/" />
@@ -67,7 +67,7 @@
       <div class="page page-1">
         <aside class="side">
           <div class="avatar">
-            <img src="./public/me.jpg" />
+            <img src="./public/me.jpg" alt="Phúc Thiện" />
           </div>
           <div class="who">
             <h1 class="name">Phúc Thiện</h1>
@@ -123,10 +123,10 @@
               <span>websites delivered</span>
             </div>
             <div>
-              <b>2 projects</b>
-              <span>independently built, with live demos</span>
-              <a href="/https://erpfrontend-eosin.vercel.app/" style="margin-right: 10px">ERP</a>
-              <a href="/https://htp-menu-frontend.vercel.app/">HPT Menu</a>
+              <b>Full-stack</b>
+              <span>personal project with live demo</span>
+              <br />
+              <a href="https://perfume-shop-vn.netlify.app/" target="_blank" rel="noopener">Perfume-shop-vn</a>
             </div>
           </div>
 
@@ -273,89 +273,52 @@
         </main>
       </div>
 
-      <!-- Page 2: personal projects showcasing React and TypeScript -->
+      <!-- Page 2: personal projects showcasing React, Next.js, and TypeScript -->
       <div class="page page-2">
         <section>
           <h2>Personal Projects</h2>
           <div class="projects">
             <article class="project">
               <div class="project-head">
-                <h3 class="project-name">ERP - Business Management System</h3>
-                <a class="btn-demo" href="https://erpfrontend-eosin.vercel.app/" target="_blank" rel="noopener">
-                  Live Demo
-                </a>
-              </div>
-              <p class="lead">An internal management system for managers and employees.</p>
-              <div class="account">
-                <b>Demo Accounts</b>
-                <div>
-                  <b>Manager:</b>
-                  <code>vqh123@gmail.com / vqh123456789</code>
-                </div>
-                <div>
-                  <b>Employee:</b>
-                  <code>trananhtuan123@gmail.com / trananhtuan123456789</code>
-                </div>
-              </div>
-              <ul class="bullets">
-                <li>Dedicated dashboards for employees and managers.</li>
-                <li>Real-time notifications for tasks and requests awaiting approval.</li>
-                <li>Time tracking, task assignment, and progress tracking.</li>
-                <li>Leave requests with pending, approved, and rejected statuses.</li>
-              </ul>
-              <div class="stack">
-                <b>Frontend:</b>
-                React + Vite, TypeScript, Tailwind CSS, React Query, Zustand, Recharts
-                <br />
-                <b>Backend:</b>
-                Express.js + TypeScript, PostgreSQL, Prisma, Supabase, JWT
-              </div>
-            </article>
-            <article class="project">
-              <div class="project-head">
-                <h3 class="project-name">HPT Menu - QR Code Ordering</h3>
-                <a class="btn-demo" href="https://htp-menu-frontend.vercel.app" target="_blank" rel="noopener">
-                  Live Demo
-                </a>
-              </div>
-              <p class="lead">Customers scan a table's QR code to place orders without installing an app.</p>
-
-              <ul class="bullets">
-                <li>
-                  An AI assistant powered by the Google Gemini API recommends dishes and answers questions about the
-                  menu.
-                </li>
-                <li>Real-time updates between customers, the kitchen, and service staff through Supabase Realtime.</li>
-              </ul>
-              <div class="stack">
-                <b>Frontend:</b>
-                React + Vite, TypeScript, Tailwind CSS, React Query, Zustand
-                <br />
-                <b>Backend:</b>
-                NestJS, PostgreSQL, Prisma, Supabase, Google AI Studio
-              </div>
-            </article>
-            <article class="project" hidden>
-              <div class="project-head">
-                <h3 class="project-name">Local-Shop - E-commerce Platform</h3>
-                <a class="btn-demo" href="https://localshop-frontend-orcin.vercel.app/" target="_blank" rel="noopener">
+                <h3 class="project-name">Perfume-shop-vn - Luxury Perfume E-commerce Platform</h3>
+                <a class="btn-demo" href="https://perfume-shop-vn.netlify.app/" target="_blank" rel="noopener">
                   Live Demo
                 </a>
               </div>
               <p class="lead">
-                A full-stack e-commerce platform with a storefront, admin panel, and a separate REST API.
+                A full-stack e-commerce platform for authentic designer &amp; niche perfumes with an SEO-friendly
+                storefront, checkout flow, customer review system, blog, and protected admin portal.
               </p>
-
               <ul class="bullets">
-                <li>Product, inventory, and order management for administrators.</li>
-                <li>JWT authentication for customers and administrators.</li>
+                <li>
+                  Built a responsive storefront with Next.js App Router (SSR/ISR &amp; Suspense skeletons), featuring a
+                  product catalog with 9 URL-synced server-side filters (brand, gender, scent profile, concentration,
+                  longevity, volume, season, origin, price range), 6 sort options, and live API instant search.
+                </li>
+                <li>
+                  Implemented product detail pages with dynamic volume/variant pricing, live stock status, multi-angle
+                  image gallery, wishlist, and a customer review system supporting star filters and up to 5 photo
+                  uploads via Cloudinary.
+                </li>
+                <li>
+                  Developed a persistent shopping cart drawer, live VND/USD currency switching, backend-validated promo
+                  codes, and a complete checkout flow integrating Vietnam Province/District/Ward cascading address
+                  lookup (COD &amp; Bank Transfer/QR).
+                </li>
+                <li>
+                  Integrated Clerk authentication (Email/Password, Google &amp; Facebook OAuth), an auth-protected
+                  internal Admin Portal, brand directory, fragrance blog, and a dedicated Express.js REST API.
+                </li>
               </ul>
               <div class="stack">
                 <b>Frontend:</b>
-                React + Vite, Tailwind CSS v4, Sass, React Query, Zustand
+                Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui
                 <br />
-                <b>Backend:</b>
-                Express, MongoDB, JWT
+                <b>Backend &amp; Services:</b>
+                Express.js REST API, Clerk Auth, Cloudinary, Vietnam Provinces API
+                <br />
+                <b>Deployment:</b>
+                Netlify (Frontend), Render (Backend API)
               </div>
             </article>
           </div>

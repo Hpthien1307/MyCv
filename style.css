@@ -377,6 +377,9 @@ ul {
   grid-template-columns: 1fr 1fr;
   gap: 18px;
 }
+.projects > .project:only-child {
+  grid-column: 1 / -1;
+}
 .project {
   border: 1px solid var(--line);
   border-radius: 12px;
