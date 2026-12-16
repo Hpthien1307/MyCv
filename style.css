@@ -166,11 +166,12 @@ ul {
   text-align: center;
 }
 .name {
-  font-size: 1.9rem;
+  font-size: 1.55rem;
   font-weight: 800;
   color: var(--ink);
   line-height: 1.1;
   letter-spacing: -0.4px;
+  white-space: nowrap;
 }
 .role {
   margin-top: 4px;
@@ -231,6 +232,17 @@ ul {
 }
 .contact a {
   color: var(--accent);
+}
+.side-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.side-list b {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .skills {
@@ -492,7 +504,7 @@ ul {
 }
 .skill-rows > div {
   display: grid;
-  grid-template-columns: 150px 1fr;
+  grid-template-columns: 155px 1fr;
   gap: 12px;
   align-items: baseline;
 }
@@ -515,12 +527,22 @@ ul {
   color: var(--ink);
 }
 @media screen and (max-width: 860px) {
+  .name {
+    white-space: normal;
+  }
   .skill-rows > div {
     grid-template-columns: 1fr;
     gap: 4px;
   }
 }
 @media print {
+  .skill-rows {
+    gap: 7px;
+  }
+  .skill-rows > div {
+    grid-template-columns: 120px 1fr;
+    gap: 8px;
+  }
   .skill-rows i {
     font-size: 7.6pt;
     padding: 1px 7px;
@@ -582,7 +604,7 @@ ul {
     height: 28mm;
   }
   .name {
-    font-size: 18pt;
+    font-size: 14.5pt;
   }
   .role {
     font-size: 10pt;
@@ -597,6 +619,10 @@ ul {
     font-size: 8pt;
     gap: 7px;
   }
+  .side-list {
+    font-size: 8pt;
+    gap: 4px;
+  }
   .ico {
     width: 12px;
     height: 12px;
@@ -608,7 +634,7 @@ ul {
     font-size: 8pt;
   }
   .main {
-    gap: 14px;
+    gap: 12px;
   }
   .main h2,
   .page-2 h2 {
